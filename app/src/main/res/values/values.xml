@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Zakázky 3D</string>
+    <string name="share_label">Nová zakázka</string>
+    <color name="window_bg">#17191A</color>
+    <color name="icon_bg">#00AE42</color>
+    <style name="Theme.Zakazky" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/window_bg</item>
+        <item name="android:colorAccent">#00AE42</item>
+    </style>
+</resources>
